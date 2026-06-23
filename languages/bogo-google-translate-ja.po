@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Bogo Google Translate 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Translates the Bogo default-language source into each language with the Google Cloud Translation API (v2) and saves the title, content and excerpt to the translated posts."
+msgstr "Bogo の翻訳グループに対し、既定言語の原文を Google Cloud Translation API (v2) で各言語へ翻訳し、タイトル・本文・抜粋を翻訳版へ保存します。"
+
+msgid "Bogo Google Translate requires the Bogo plugin to be active."
+msgstr "Bogo Google Translate を使うには Bogo プラグインを有効化してください。"
+
+msgid "Translation Glossary"
+msgstr "翻訳辞書"
+
+msgid "Term"
+msgstr "用語"
+
+msgid "Add Term"
+msgstr "用語を追加"
+
+msgid "Edit Term"
+msgstr "用語を編集"
+
+msgid "New Term"
+msgstr "新しい用語"
+
+msgid "Search Terms"
+msgstr "用語を検索"
+
+msgid "No terms found"
+msgstr "用語がありません"
+
+msgid "Translations per Language"
+msgstr "各言語の訳語"
+
+msgid "Add target languages in Bogo first."
+msgstr "先に Bogo で翻訳先の言語を追加してください。"
+
+msgid "Enter the source term (default language) in the title field, and its translation for each language below. Languages left blank are translated automatically."
+msgstr "タイトル欄に原語 (日本語) を、下に各言語の訳語を入力してください。空欄の言語はそのまま自動翻訳されます。"
+
+msgid "Google Translate"
+msgstr "Google 翻訳"
+
+msgid "The source (default language) post was not found. Create a translation first."
+msgstr "原文 (既定言語) の投稿が見つかりません。先に翻訳版を作成してください。"
+
+msgid "There are no translations to write to. Add a translation in Bogo."
+msgstr "翻訳先の言語版がありません。Bogo で翻訳版を追加してください。"
+
+msgid "Please register an API key on the <a href=\"%s\">settings page</a> first."
+msgstr "先に <a href=\"%s\">設定ページ</a> で API キーを登録してください。"
+
+msgid "Source: %s"
+msgstr "原文: %s"
+
+msgid "This post is a translation. It will be overwritten based on the source."
+msgstr "※この投稿は翻訳版です。原文を元に上書きされます。"
+
+msgid "Targets (will be overwritten):"
+msgstr "翻訳先 (上書きされます):"
+
+msgid "Translate & Save"
+msgstr "翻訳して保存"
+
+msgid "Translating..."
+msgstr "翻訳中..."
+
+msgid "Done."
+msgstr "完了しました。"
+
+msgid "Error: "
+msgstr "エラー: "
+
+msgid "Security check failed."
+msgstr "セキュリティ検証に失敗しました。"
+
+msgid "You do not have permission."
+msgstr "権限がありません。"
+
+msgid "The source post was not found."
+msgstr "原文の投稿が見つかりません。"
+
+msgid "No edit permission"
+msgstr "編集権限がありません"
+
+msgid "Translated and saved: %s"
+msgstr "翻訳して保存しました: %s"
+
+msgid "Some failed: "
+msgstr "一部失敗: "
+
+msgid "Google Cloud Translation API key (v2)"
+msgstr "Google Cloud Translation API キー (v2)"
+
+msgid "(Set via the BGT_API_KEY constant in wp-config.php)"
+msgstr "（wp-config.php の BGT_API_KEY 定数で設定済み）"
+
+msgid "The BGT_API_KEY constant is defined in wp-config.php, so it takes precedence. The value on this page is not used."
+msgstr "wp-config.php の定数 BGT_API_KEY が定義されているため、こちらが優先されます。設定ページの値は使用されません。"
+
+msgid "Enter your v2 API key (it starts with \"AIza...\")."
+msgstr "「AIza...」で始まる v2 API キーを入力してください。"
+
+msgid "Alternatively, add <code>define( 'BGT_API_KEY', 'AIza...' );</code> to <code>wp-config.php</code>, which takes precedence."
+msgstr "または <code>wp-config.php</code> に <code>define( 'BGT_API_KEY', 'AIza...' );</code> と記述すれば、そちらが優先されます。"
+
+msgid "A \"Google Translate\" box appears in the sidebar of the post and page editor. You can translate the source (default language) into each translation and save it."
+msgstr "投稿・固定ページの編集画面のサイドバーに「Google 翻訳」ボックスが表示されます。原文 (既定言語) を各翻訳版へ翻訳・保存できます。"
+
+msgid "API key is not configured."
+msgstr "API キーが設定されていません。"
+
+msgid "Translation API returned an error (HTTP %d)."
+msgstr "Translation API がエラーを返しました (HTTP %d)。"
+
+msgid "The Translation API response was malformed."
+msgstr "Translation API のレスポンス形式が不正です。"

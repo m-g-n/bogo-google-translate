@@ -1,0 +1,191 @@
+# Copyright (C) 2026 mgn
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bogo Google Translate 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bogo-google-translate\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-06-23T10:35:17+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: bogo-google-translate\n"
+
+#. Plugin Name of the plugin
+#: bogo-google-translate.php
+#: includes/settings.php:12
+#: includes/settings.php:13
+#: includes/settings.php:90
+msgid "Bogo Google Translate"
+msgstr ""
+
+#. Description of the plugin
+#: bogo-google-translate.php
+msgid "Translates the Bogo default-language source into each language with the Google Cloud Translation API (v2) and saves the title, content and excerpt to the translated posts."
+msgstr ""
+
+#. Author of the plugin
+#: bogo-google-translate.php
+msgid "mgn"
+msgstr ""
+
+#: bogo-google-translate.php:39
+msgid "Bogo Google Translate requires the Bogo plugin to be active."
+msgstr ""
+
+#: includes/glossary.php:24
+#: includes/glossary.php:32
+msgid "Translation Glossary"
+msgstr ""
+
+#: includes/glossary.php:25
+msgid "Term"
+msgstr ""
+
+#: includes/glossary.php:26
+#: includes/glossary.php:27
+msgid "Add Term"
+msgstr ""
+
+#: includes/glossary.php:28
+msgid "Edit Term"
+msgstr ""
+
+#: includes/glossary.php:29
+msgid "New Term"
+msgstr ""
+
+#: includes/glossary.php:30
+msgid "Search Terms"
+msgstr ""
+
+#: includes/glossary.php:31
+msgid "No terms found"
+msgstr ""
+
+#: includes/glossary.php:55
+msgid "Translations per Language"
+msgstr ""
+
+#: includes/glossary.php:89
+msgid "Add target languages in Bogo first."
+msgstr ""
+
+#: includes/glossary.php:93
+msgid "Enter the source term (default language) in the title field, and its translation for each language below. Languages left blank are translated automatically."
+msgstr ""
+
+#: includes/metabox.php:21
+msgid "Google Translate"
+msgstr ""
+
+#: includes/metabox.php:43
+msgid "The source (default language) post was not found. Create a translation first."
+msgstr ""
+
+#: includes/metabox.php:59
+msgid "There are no translations to write to. Add a translation in Bogo."
+msgstr ""
+
+#. translators: %s: settings page URL
+#: includes/metabox.php:67
+#, php-format
+msgid "Please register an API key on the <a href=\"%s\">settings page</a> first."
+msgstr ""
+
+#. translators: %s: source language name
+#: includes/metabox.php:81
+#, php-format
+msgid "Source: %s"
+msgstr ""
+
+#: includes/metabox.php:86
+msgid "This post is a translation. It will be overwritten based on the source."
+msgstr ""
+
+#: includes/metabox.php:89
+msgid "Targets (will be overwritten):"
+msgstr ""
+
+#: includes/metabox.php:96
+msgid "Translate & Save"
+msgstr ""
+
+#: includes/metabox.php:142
+msgid "Translating..."
+msgstr ""
+
+#: includes/metabox.php:143
+msgid "Done."
+msgstr ""
+
+#: includes/metabox.php:144
+msgid "Error: "
+msgstr ""
+
+#: includes/metabox.php:159
+msgid "Security check failed."
+msgstr ""
+
+#: includes/metabox.php:163
+msgid "You do not have permission."
+msgstr ""
+
+#: includes/metabox.php:169
+msgid "The source post was not found."
+msgstr ""
+
+#: includes/metabox.php:185
+msgid "No edit permission"
+msgstr ""
+
+#. translators: %s: comma separated language names
+#: includes/metabox.php:244
+#, php-format
+msgid "Translated and saved: %s"
+msgstr ""
+
+#: includes/metabox.php:249
+msgid "Some failed: "
+msgstr ""
+
+#: includes/settings.php:40
+msgid "Google Cloud Translation API key (v2)"
+msgstr ""
+
+#: includes/settings.php:63
+msgid "(Set via the BGT_API_KEY constant in wp-config.php)"
+msgstr ""
+
+#: includes/settings.php:64
+msgid "The BGT_API_KEY constant is defined in wp-config.php, so it takes precedence. The value on this page is not used."
+msgstr ""
+
+#: includes/settings.php:74
+msgid "Enter your v2 API key (it starts with \"AIza...\")."
+msgstr ""
+
+#: includes/settings.php:76
+msgid "Alternatively, add <code>define( 'BGT_API_KEY', 'AIza...' );</code> to <code>wp-config.php</code>, which takes precedence."
+msgstr ""
+
+#: includes/settings.php:99
+msgid "A \"Google Translate\" box appears in the sidebar of the post and page editor. You can translate the source (default language) into each translation and save it."
+msgstr ""
+
+#: includes/translator.php:74
+msgid "API key is not configured."
+msgstr ""
+
+#. translators: %d: HTTP status code returned by the Translation API
+#: includes/translator.php:125
+#, php-format
+msgid "Translation API returned an error (HTTP %d)."
+msgstr ""
+
+#: includes/translator.php:131
+msgid "The Translation API response was malformed."
+msgstr ""
